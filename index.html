@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="SecureChoice Insurance helps you request and compare protection options on WhatsApp." />
   <title>SkyPunt Shop | Protection made simpler</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376662589"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18376662589');
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
@@ -66,6 +73,15 @@ window.addEventListener('load', () => setTimeout(() => modal.classList.add('show
 document.getElementById('closeModal').addEventListener('click', closeOffer);
 document.getElementById('laterButton').addEventListener('click', closeOffer);
 modal.addEventListener('click', (event) => { if (event.target === modal) closeOffer(); });
+document.querySelectorAll('a[href^="https://wa.me/"]').forEach((link) => {
+  link.addEventListener('click', () => {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18376662589/gyBpCPyG3d4cEL281rpE',
+      'value': 1.0,
+      'currency': 'INR'
+    });
+  });
+});
 </script>
 </body>
 </html>
