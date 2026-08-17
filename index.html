@@ -5,6 +5,30 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Skypunt Fly helps travellers explore flight options and plan their next journey with personal WhatsApp assistance.">
 <title>Skypunt Fly | Travel further</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18372032952"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18372032952');
+
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18372032952/3_BDCIr9luMcELjzu7hE',
+        'value': 1.0,
+        'currency': 'INR',
+        'event_callback': callback
+    });
+    return false;
+  }
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
@@ -19,7 +43,7 @@
 <a href="#journeys">Journeys</a>
 <a href="#why">Why Skypunt</a>
 <a href="#offer">10% offer</a>
-<a class="chat small" href="https://wa.link/9bdaon" target="_blank" rel="noopener">WhatsApp help ↗</a>
+<a class="chat small" href="https://wa.link/9bdaon" target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">WhatsApp help ↗</a>
 </nav>
 </header>
 <main id="top">
@@ -33,7 +57,7 @@
 <em>Go further.</em>
 </h1>
 <p>Discover flight options, get personal support and take the next step toward your journey.</p>
-<a class="chat" href="https://wa.link/9bdaon" target="_blank" rel="noopener">Plan on WhatsApp <b>↗</b>
+<a class="chat" href="https://wa.link/9bdaon" target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Plan on WhatsApp <b>↗</b>
 </a>
 <div class="hero-stats">
 <span>
@@ -84,7 +108,7 @@
 <p class="tag">WHY SKYPUNT FLY</p>
 <h2>Fast help, clear answers, and a more <em>human</em> way to plan.</h2>
 <p>Our WhatsApp-first service keeps your travel conversation simple. Ask about routes, timing and options whenever you need help.</p>
-<a class="outline" href="https://wa.link/9bdaon" target="_blank" rel="noopener">Chat with travel support ↗</a>
+<a class="outline" href="https://wa.link/9bdaon" target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Chat with travel support ↗</a>
 </div>
 <div class="sky-lines">
 <span>ROUTE<br>READY</span>
@@ -118,7 +142,7 @@
 <h2>Your next journey starts with <em>10% off.</em>
 </h2>
 <p>Tap the button, connect on WhatsApp and mention the Skypunt Fly welcome offer. Our team will help you plan from there.</p>
-<a class="chat" href="https://wa.link/9bdaon" target="_blank" rel="noopener">Claim offer on WhatsApp <b>↗</b>
+<a class="chat" href="https://wa.link/9bdaon" target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Claim offer on WhatsApp <b>↗</b>
 </a>
 </div>
 </section>
@@ -128,9 +152,9 @@
 <span>↗</span> SKYPUNT <small>FLY</small>
 </a>
 <p>Take flight with clear, personal support.</p>
-<a href="https://wa.link/9bdaon" target="_blank" rel="noopener">24/7 WhatsApp helpline ↗</a>
+<a href="https://wa.link/9bdaon" target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">24/7 WhatsApp helpline ↗</a>
 </footer>
-<a class="float" href="https://wa.link/9bdaon" target="_blank" rel="noopener">◔ <b>WhatsApp</b>
+<a class="float" href="https://wa.link/9bdaon" target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">◔ <b>WhatsApp</b>
 </a>
 <div class="modal-backdrop" id="welcome">
 <div class="modal">
@@ -139,7 +163,7 @@
 <p class="tag navy">WELCOME TO SKYPUNT FLY</p>
 <h2>Get <em>10% off</em> your first booking.</h2>
 <p>Message us on WhatsApp for quick personal assistance and to claim your welcome offer.</p>
-<a class="chat modal-btn" href="https://wa.link/9bdaon" target="_blank" rel="noopener">Claim 10% on WhatsApp <b>↗</b>
+<a class="chat modal-btn" href="https://wa.link/9bdaon" target="_blank" rel="noopener" onclick="return gtag_report_conversion(this.href);">Claim 10% on WhatsApp <b>↗</b>
 </a>
 <button class="later">Maybe later</button>
 </div>
@@ -148,6 +172,5 @@
 </script>
 </body>
 </html>
-
 
 
